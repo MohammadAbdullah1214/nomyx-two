@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CustomCursor, Footer, Navbar } from "@/app/home";
+import DownloadPopup from "@/app/components/DownloadPopup";
 import ComparisonPage from "@/app/components/comparisons/three-model/ComparisonPage";
 import { faqs } from "@/app/components/comparisons/three-model/content";
 import "@/app/css/comparisons.css";
@@ -39,6 +40,7 @@ export default function ThreeModelComparisonPage() {
       <div className="three-model-footer">
         <Footer />
       </div>
+      <DownloadPopup />
     </>
   );
 }

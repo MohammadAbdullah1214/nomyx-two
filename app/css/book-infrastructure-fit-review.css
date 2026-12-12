@@ -1,0 +1,465 @@
+/* Book an Infrastructure Fit Review page styles
+ * Reuses globals.css theme tokens (--color-ink, --color-ink-muted, --color-accent, --color-amber)
+ * and utility classes (.custom-container, .eyebrow, .font-sans).
+ */
+
+.fit-review-page {
+  background: linear-gradient(180deg, #D9EFFF 0%, #D9EFFF 12%, #FFFFFF 46%, #FFFFFF 100%);
+}
+
+.fit-review-section {
+  padding-top: 7.5rem;
+  padding-bottom: 4.5rem;
+}
+
+@media (min-width: 768px) {
+  .fit-review-section {
+    padding-top: 9rem;
+    padding-bottom: 6rem;
+  }
+}
+
+/* 2-column booking layout: 5fr sticky intro + 7fr form card */
+.bgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 1280px) {
+  .bgrid {
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .bgrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left sticky intro panel */
+.bintro {
+  position: sticky;
+  top: 6.5rem;
+  background: #ffffff;
+  border: 1px solid #DCE3EE;
+  color: var(--color-ink);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  box-shadow: 0 12px 40px -24px rgba(10, 17, 40, 0.14);
+}
+
+@media (min-width: 1024px) {
+  .bintro {
+    padding: 2.5rem 2.25rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .bintro {
+    position: relative;
+    top: 0;
+  }
+}
+
+.bpill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  background: #EAF1FD;
+  border: 1px solid #D6E4FA;
+  border-radius: 999px;
+  padding: 6px 12px;
+  line-height: 1.2;
+}
+
+.bintro-title {
+  margin-top: 1.25rem;
+  font-size: clamp(1.75rem, 2.5vw, 2.65rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.blede {
+  margin-top: 0.875rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+.bsteps {
+  margin: 2rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.bsteps li {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 0.875rem;
+  align-items: start;
+}
+
+.bsteps .bn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-accent);
+  background: #EAF1FD;
+  border: 1px solid #EAF1FD;
+  flex-shrink: 0;
+}
+
+.bsteps li.on .bn {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.bsteps b {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.35;
+}
+
+.bsteps span:not(.bn) {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #6B7690;
+}
+
+.bq {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #E8EDF4;
+  font-size: 0.925rem;
+  color: var(--color-ink-muted);
+}
+
+.bq a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bq a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Right form card */
+.fcard {
+  background: #ffffff;
+  border: 1px solid #DCE3EE;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  box-shadow: 0 12px 40px -20px rgba(10, 17, 40, 0.12);
+}
+
+@media (min-width: 768px) {
+  .fcard {
+    padding: 2.25rem 2.5rem;
+  }
+}
+
+.fcard-h {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.fcard-s {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  color: #6B7690;
+}
+
+.fcard-s .req {
+  color: #C40000;
+  font-weight: 600;
+}
+
+.fnote {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #E8EDF4;
+  font-size: 0.775rem;
+  color: #6B7690;
+  line-height: 1.55;
+}
+
+.fnote a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ActiveCampaign Form 5 scoped styles */
+#cform #_form_5_ {
+  margin: 1.35rem 0 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  background: transparent !important;
+  color: var(--color-ink) !important;
+  font-family: inherit !important;
+}
+
+#cform #_form_5_ * {
+  box-sizing: border-box;
+}
+
+#cform #_form_5_ ._form-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+#cform #_form_5_ ._form_element {
+  margin-bottom: 16px;
+  grid-column: 1 / -1;
+  position: relative;
+}
+
+#cform #_form_5_ ._field_name,
+#cform #_form_5_ ._field_email,
+#cform #_form_5_ ._field_customer_account,
+#cform #_form_5_ ._field23 {
+  grid-column: auto;
+}
+
+#cform #_form_5_ ._field24,
+#cform #_form_5_ ._field25,
+#cform #_form_5_ ._field26,
+#cform #_form_5_ ._field27,
+#cform #_form_5_ ._field28,
+#cform #_form_5_ ._field29,
+#cform #_form_5_ ._field30 {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  #cform #_form_5_ ._form-content {
+    grid-template-columns: 1fr;
+  }
+  #cform #_form_5_ ._field_name,
+  #cform #_form_5_ ._field_email,
+  #cform #_form_5_ ._field_customer_account,
+  #cform #_form_5_ ._field23 {
+    grid-column: 1 / -1;
+  }
+}
+
+#cform #_form_5_ ._form-label {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--color-ink) !important;
+  margin-bottom: 6px;
+  line-height: 1.4 !important;
+  display: block;
+}
+
+#cform #_form_5_ .field-required {
+  color: #C40000;
+  margin-left: 2px;
+}
+
+#cform #_form_5_ input[type="text"],
+#cform #_form_5_ textarea:not(.g-recaptcha-response) {
+  font-family: inherit !important;
+  font-size: 15px !important;
+  color: var(--color-ink) !important;
+  border: 1px solid #D3DBE7 !important;
+  border-radius: 10px !important;
+  padding: 11px 14px !important;
+  background: #F7F9FC !important;
+  width: 100%;
+  line-height: 1.4 !important;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s !important;
+}
+
+#cform #_form_5_ input[type="text"]:focus,
+#cform #_form_5_ textarea:focus {
+  border-color: var(--color-accent) !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(33, 94, 199, 0.15) !important;
+  outline: 0 !important;
+}
+
+#cform #_form_5_ input::placeholder,
+#cform #_form_5_ textarea::placeholder {
+  color: #8A94A6 !important;
+  opacity: 1;
+}
+
+#cform #_form_5_ textarea {
+  min-height: 125px !important;
+  resize: vertical !important;
+}
+
+#cform #_form_5_ ._field_captcha ._form-label {
+  font-weight: 500 !important;
+  color: #6B7690 !important;
+  font-size: 13px !important;
+}
+
+#cform #_form_5_ ._button-wrapper {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+}
+
+/* Primary Amber Submit Button matching the Fit Review handoff */
+#cform #_form_5_ ._submit {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  width: 100%;
+  font-family: inherit !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  background: var(--color-amber) !important;
+  color: var(--color-ink) !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  padding: 15px 18px !important;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.25s !important;
+}
+
+#cform #_form_5_ ._submit::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -75%;
+  width: 50%;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.65) 50%,
+    rgba(255, 255, 255, 0) 80%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+}
+
+#cform #_form_5_ ._submit:hover:not(:disabled) {
+  background: #e09700 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(247, 166, 0, 0.65);
+}
+
+#cform #_form_5_ ._submit:hover:not(:disabled)::after {
+  animation: fit-review-sheen 0.95s ease-in-out forwards;
+}
+
+#cform #_form_5_ ._submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+#cform #_form_5_ ._submit:focus-visible {
+  outline: 3px solid rgba(247, 166, 0, 0.45);
+  outline-offset: 3px;
+}
+
+#cform #_form_5_ ._submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#cform #_form_5_ ._submit.processing {
+  color: transparent !important;
+}
+
+#cform #_form_5_ ._submit.processing::before {
+  content: "";
+  width: 1.1em;
+  height: 1.1em;
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  border: double 3px transparent;
+  border-radius: 50%;
+  background-image: linear-gradient(#F7A600, #F7A600), conic-gradient(#F7A600, #0A1128);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+  animation: 1200ms ease 0s infinite normal none running fit-review-spin;
+}
+
+@keyframes fit-review-sheen {
+  from {
+    left: -75%;
+  }
+  to {
+    left: 125%;
+  }
+}
+
+@keyframes fit-review-spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(450deg);
+  }
+}
+
+#cform ._form-thank-you {
+  margin-top: 1.25rem;
+  background: #EAF1FD;
+  border: 1px solid #C8D8F4;
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: left;
+  font-size: 16px;
+  color: #19233D;
+  line-height: 1.6;
+}
+
+#cform ._error-inner {
+  margin-top: 1rem;
+  padding: 10px 12px 10px 34px;
+  background-color: #FFDDDD;
+  background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0C12.4183 0 16 3.58172 16 8ZM9 3V9H7V3H9ZM9 13V11H7V13H9Z' fill='%23CA0000'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #CA0000;
+  border-radius: 8px;
+}
+
+@media (max-width: 380px) {
+  #cform #_form_5_ .g-recaptcha {
+    transform: scale(0.88);
+    transform-origin: 0 0;
+    height: 70px;
+  }
+}

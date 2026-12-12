@@ -318,8 +318,8 @@ export default function StageFinder() {
       <div id="worksheet" className="lc-actions">
         <Action
           text="Download the Stage-Finder + Cost-of-Staying Worksheet"
-          onClick={downloadWorksheet}
           tone="outline"
+          dataNxForm="6"
         />
       </div>
     </>

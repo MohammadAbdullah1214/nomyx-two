@@ -10,6 +10,8 @@ type AnimatedActionProps = {
   onClick?: () => void;
   tone?: "amber" | "outline" | "white" | "accent" | "outline-white";
   target?: "_blank";
+  dataNxForm?: string;
+  dataCta?: string;
 };
 
 export default function AnimatedAction({
@@ -18,6 +20,8 @@ export default function AnimatedAction({
   onClick,
   tone = "amber",
   target,
+  dataNxForm,
+  dataCta,
 }: AnimatedActionProps) {
   const reducedMotion = useReducedMotion();
   const tones = {
@@ -65,11 +69,19 @@ export default function AnimatedAction({
       href={href}
       target={target}
       rel={target === "_blank" ? "noopener noreferrer" : undefined}
+      data-nx-form={dataNxForm}
+      data-cta={dataCta}
     >
       {label}
     </motion.a>
   ) : (
-    <motion.button {...animation} type="button" onClick={onClick}>
+    <motion.button
+      {...animation}
+      type="button"
+      onClick={onClick}
+      data-nx-form={dataNxForm}
+      data-cta={dataCta}
+    >
       {label}
     </motion.button>
   );

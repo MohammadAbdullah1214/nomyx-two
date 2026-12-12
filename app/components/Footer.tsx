@@ -10,6 +10,7 @@ import {
   type FooterLink,
 } from "@/app/components/footerNavigation";
 import PreferredSourceButton from "@/app/components/PreferredSourceButton";
+import FooterNewsletter from "@/app/components/FooterNewsletter";
 import { AnimatedButton } from "@/app/components/evergreen/shared";
 import pageContent from "@/app/pageContent.json";
 
@@ -149,6 +150,9 @@ export const Footer = ({
 
         {/* Main Footer */}
         <div className="nf-main relative z-10">
+          <div className="nf-wrap">
+            <FooterNewsletter />
+          </div>
           <div className="nf-wrap nf-grid">
             <div className="nf-brand">
               <Link className="nf-logo" href="/" aria-label="Nomyx home">

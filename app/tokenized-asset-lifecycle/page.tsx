@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CustomCursor, Footer, Navbar } from "@/app/home";
+import DownloadPopup from "@/app/components/DownloadPopup";
 import LifecyclePage from "@/app/components/lifecycle/LifecyclePage";
 import "@/app/css/tokenized-asset-lifecycle.css";
 import "@/app/css/lifecycle-diagrams.css";
@@ -22,6 +23,7 @@ export default function TokenizedAssetLifecyclePage() {
         <LifecyclePage />
       </main>
       <Footer />
+      <DownloadPopup />
     </>
   );
 }
