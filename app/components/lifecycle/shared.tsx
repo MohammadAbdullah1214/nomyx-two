@@ -17,6 +17,8 @@ type ActionProps = {
   download?: string;
   expanded?: boolean;
   controls?: string;
+  dataNxForm?: string;
+  dataCta?: string;
 };
 
 export function Action({
@@ -29,6 +31,8 @@ export function Action({
   download,
   expanded,
   controls,
+  dataNxForm,
+  dataCta,
 }: ActionProps) {
   const className = `lc-action lc-action-${tone}`;
   let characterOffset = 0;
@@ -66,6 +70,8 @@ export function Action({
       onClick={onClick}
       target={href === bookingUrl ? "_blank" : undefined}
       rel={href === bookingUrl ? "noopener noreferrer" : undefined}
+      data-nx-form={dataNxForm}
+      data-cta={dataCta}
     >
       {content}
     </motion.a>
@@ -78,6 +84,8 @@ export function Action({
       aria-controls={controls}
       disabled={disabled}
       onClick={onClick}
+      data-nx-form={dataNxForm}
+      data-cta={dataCta}
     >
       {content}
     </motion.button>

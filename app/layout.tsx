@@ -158,6 +158,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             {...{ "preferred-sources-control": "manual" }}
           />
         )}
+        <Script
+          id="nomyx-cta-tracking"
+          src="/nomyx-cta-tracking.js"
+          strategy="afterInteractive"
+        />
         <ToastProvider />
       </body>
     </html>

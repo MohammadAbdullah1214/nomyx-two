@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CustomCursor, Footer, Navbar } from "@/app/home";
+import DownloadPopup from "@/app/components/DownloadPopup";
 import ComparisonPage from "@/app/components/comparisons/nomyx-vs-securitize/ComparisonPage";
 import { faqs } from "@/app/components/comparisons/nomyx-vs-securitize/content";
 import "@/app/css/comparisons.css";
@@ -41,6 +42,7 @@ export default function NomyxVsSecuritizePage() {
         ctaDescription="Bring us your asset and your shortlist. We will help you name the questions your investment committee should answer before choosing a provider."
         ctaButtonText="Book an Infrastructure Fit Review"
       />
+      <DownloadPopup />
     </>
   );
 }

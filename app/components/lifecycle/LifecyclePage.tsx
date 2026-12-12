@@ -96,6 +96,7 @@ function Hero() {
               text="Download the Stage-Finder + Cost-of-Staying Worksheet"
               href="#worksheet"
               tone="outline"
+              dataNxForm="6"
             />
           </div>
         </div>
@@ -763,6 +764,7 @@ function Assessment() {
             text="Download the Stage-Finder + Cost-of-Staying Worksheet"
             href="#worksheet"
             tone="outline"
+            dataNxForm="6"
           />
         </div>
         <p className="lc-note">
@@ -856,6 +858,7 @@ export default function LifecyclePage() {
               text="Download the worksheet"
               href="#worksheet"
               tone="outline"
+              dataNxForm="6"
             />
           </div>
         </div>
