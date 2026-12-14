@@ -1,14 +1,14 @@
 /* ===== footer css: START ===== */
 .nx-footer {
-  --nf-ink: #0A1128;
-  --nf-body: #42546E;
+  --nf-ink: var(--color-ink);
+  --nf-body: var(--color-ink-muted);
   --nf-muted: #6B7690;
-  --nf-blue: #215EC7;
+  --nf-blue: var(--color-accent);
   --nf-bg: #F2F9FF;
   --nf-sub: #E6EFFB;
   --nf-line: #D3DEEE;
   color: var(--nf-ink);
-  background: var(--nf-bg);
+  background: var(--color-bg);
   -webkit-font-smoothing: antialiased;
 }
 .nx-footer * {
@@ -49,7 +49,186 @@
   padding: 0 max(20px, 4vw);
 }
 .nf-main {
-  padding: 56px 0 48px;
+  padding: 0 0 48px;
+}
+.nf-newsletter-wrap {
+  margin-block: 56px;
+}
+
+/* Newsletter Card Redesign (ActiveCampaign Form 10) */
+.nx-footer #nxnl {
+  --f: var(--font-sans);
+  --ink: var(--color-bg);
+  --blue: var(--color-accent);
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+  gap: 32px 44px;
+  align-items: center;
+  margin: 0 !important;
+  padding: 36px 40px;
+  border-radius: 24px;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  background:
+    radial-gradient(circle at 12% 0%, rgb(33 94 199 / 0.34), transparent 55%),
+    radial-gradient(circle at 92% 100%, rgb(0 77 221 / 0.22), transparent 50%),
+    var(--color-hero-bg);
+  box-shadow: none;
+  color: var(--color-bg);
+  font-family: var(--font-sans);
+}
+.nx-footer #nxnl .nxnl-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.nx-footer #nxnl .nxnl-text::before {
+  content: "Newsletter";
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  margin-bottom: 4px;
+  border-radius: 999px;
+  border: 1px solid rgb(255 255 255 / 0.22);
+  background: rgb(255 255 255 / 0.07);
+  color: rgb(255 255 255 / 0.88);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.nx-footer #nxnl .nxnl-text .nxnl-h {
+  flex: none;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--color-bg);
+}
+.nx-footer #nxnl .nxnl-text .nxnl-p {
+  flex: none;
+  max-width: 440px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.74);
+}
+.nx-footer #nxnl .nxnl-text .nxnl-note {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 0.56);
+}
+.nx-footer #nxnl .nxnl-text .nxnl-note a {
+  color: rgb(255 255 255 / 0.88);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s;
+}
+.nx-footer #nxnl .nxnl-text .nxnl-note a:hover {
+  color: var(--color-bg);
+}
+.nx-footer #nxnl #nxnlBody ._form {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: var(--color-bg) !important;
+  font-family: var(--font-sans) !important;
+}
+.nx-footer #nxnl #nxnlBody ._form ._form-content {
+  display: grid !important;
+  grid-template-columns: minmax(304px, 1fr) minmax(0, 1fr) !important;
+  gap: 16px !important;
+  align-items: end !important;
+}
+.nx-footer #nxnl #nxnlBody ._form ._form_element {
+  margin: 0 !important;
+}
+.nx-footer #nxnl #nxnlBody ._field_name {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+}
+.nx-footer #nxnl #nxnlBody ._field_email {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+}
+.nx-footer #nxnl #nxnlBody ._field_captcha {
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  margin: 0 !important;
+}
+.nx-footer #nxnl #nxnlBody ._button-wrapper {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  margin: 0 !important;
+  align-self: end !important;
+}
+.nx-footer #nxnl #nxnlBody ._form ._form-label {
+  font-family: var(--font-sans) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: rgb(255 255 255 / 0.9) !important;
+  margin-bottom: 6px !important;
+}
+.nx-footer #nxnl #nxnlBody ._form ._field_captcha ._form-label {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: rgb(255 255 255 / 0.68) !important;
+}
+.nx-footer #nxnl #nxnlBody ._form .field-required {
+  color: var(--color-amber) !important;
+}
+.nx-footer #nxnl #nxnlBody ._form input[type="text"] {
+  font-family: var(--font-sans) !important;
+  font-size: 15px !important;
+  color: var(--color-bg) !important;
+  background: rgb(255 255 255 / 0.08) !important;
+  border: 1px solid rgb(255 255 255 / 0.18) !important;
+  border-radius: 12px !important;
+  padding: 13px 16px !important;
+  line-height: 1.4 !important;
+  transition: border-color 0.15s, box-shadow 0.15s, background-color 0.15s;
+}
+.nx-footer #nxnl #nxnlBody ._form input[type="text"]::placeholder {
+  color: rgb(255 255 255 / 0.45) !important;
+}
+.nx-footer #nxnl #nxnlBody ._form input[type="text"]:focus {
+  border-color: var(--color-accent) !important;
+  background: rgb(255 255 255 / 0.12) !important;
+  box-shadow: 0 0 0 3px rgb(33 94 199 / 0.35) !important;
+}
+.nx-footer #nxnl #nxnlBody ._form ._submit {
+  width: 100% !important;
+  min-height: 52px;
+  padding: 14px 22px !important;
+  border-radius: 12px !important;
+  background: var(--color-accent) !important;
+  color: var(--color-bg) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  white-space: nowrap;
+}
+.nx-footer #nxnl #nxnlBody ._form ._submit:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-accent) 88%, white) !important;
+  box-shadow: 0 12px 28px -8px rgb(33 94 199 / 0.6);
+}
+.nx-footer #nxnl #nxnlBody ._form ._form-thank-you {
+  padding: 18px 20px !important;
+  border-radius: 12px;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  background: rgb(255 255 255 / 0.08);
+  color: var(--color-bg) !important;
+  font-size: 16px !important;
+  line-height: 1.55;
+}
+.nx-footer #nxnl #nxnlBody ._clear-element {
+  display: none;
 }
 .nf-grid {
   display: grid;
@@ -229,6 +408,16 @@
     transition: none;
   }
 }
+@media (max-width: 1180px) {
+  .nx-footer #nxnl {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 32px 28px;
+  }
+  .nx-footer #nxnl .nxnl-text .nxnl-p {
+    max-width: 600px;
+  }
+}
 @media (max-width: 1100px) {
   .nf-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -251,7 +440,31 @@
 }
 @media (max-width: 700px) {
   .nf-main {
-    padding: 40px 0 32px;
+    padding: 0 0 32px;
+  }
+  .nf-newsletter-wrap {
+    margin-block: 40px;
+  }
+  .nx-footer #nxnl {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+  .nx-footer #nxnl .nxnl-text .nxnl-h {
+    font-size: 22px;
+  }
+  .nx-footer #nxnl #nxnlBody ._form ._form-content {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+  .nx-footer #nxnl #nxnlBody ._field_name,
+  .nx-footer #nxnl #nxnlBody ._field_email,
+  .nx-footer #nxnl #nxnlBody ._field_captcha,
+  .nx-footer #nxnl #nxnlBody ._button-wrapper {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+  .nx-footer #nxnl #nxnlBody ._form ._submit {
+    width: 100% !important;
   }
   .nf-grid {
     grid-template-columns: 1fr 1fr;
@@ -308,6 +521,12 @@
   }
   .nf-legal a {
     font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .nx-footer #nxnl #nxnlBody .g-recaptcha {
+    transform: scale(0.88);
+    transform-origin: 0 0;
   }
 }
 @media (max-width: 330px) {

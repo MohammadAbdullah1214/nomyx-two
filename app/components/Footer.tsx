@@ -132,9 +132,9 @@ export const Footer = ({
 
         {/* CTA Content (rendered if ctaTitle is provided) */}
         {ctaTitle ? (
-          <div className="custom-container relative z-10 mb-24 md:mb-32 text-center">
+          <div className="custom-container relative z-10 text-center">
             <h2 className="section-heading mb-5">{ctaTitle}</h2>
-            <p className="mx-auto mb-12 max-w-2xl text-[18px] text-[#42546E]">
+            <p className="mx-auto mb-12 max-w-2xl text-[18px] text-ink-muted">
               {ctaDescription}
             </p>
             <AnimatedButton
@@ -150,7 +150,7 @@ export const Footer = ({
 
         {/* Main Footer */}
         <div className="nf-main relative z-10">
-          <div className="nf-wrap">
+          <div className="nf-wrap nf-newsletter-wrap">
             <FooterNewsletter />
           </div>
           <div className="nf-wrap nf-grid">
