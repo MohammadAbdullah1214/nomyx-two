@@ -43,7 +43,7 @@
     var url;
     try { url = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
     if (url.host !== location.host || url.pathname.replace(/\/+$/, '') !== BOOK_PATH) return;
-    var v = values(a.getAttribute('data-cta') || slug(a.textContent));
+    var v = values(a.getAttribute('data-cta') || slug(a.getAttribute('aria-label') || a.textContent));
     Object.keys(v).forEach(function (k) { if (!url.searchParams.get(k)) url.searchParams.set(k, v[k]); });
     a.href = url.toString();
   }

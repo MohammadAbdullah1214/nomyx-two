@@ -74,9 +74,8 @@ export default function Hero() {
         <div className="cta-row">
           <AnimatedAction
             text="Book an Infrastructure Fit Review"
-            href="https://bookings.cloud.microsoft/book/NomyxDiscoveryCall@nomyx.io/?ismsaljsauthenabled=true"
+            href="/book-infrastructure-fit-review"
             tone="amber"
-            target="_blank"
           />
           <ScorecardDownload />
         </div>

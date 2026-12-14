@@ -136,6 +136,7 @@ export const AnimatedButton = ({
   return (
     <motion.a
       href={href}
+      aria-label={text}
       onClick={onClick}
       target={target}
       rel={rel}

@@ -54,9 +54,8 @@ export default function FitReview() {
         <div className="plan-cta">
           <AnimatedAction
             text="Book an Infrastructure Fit Review"
-            href="https://bookings.cloud.microsoft/book/NomyxDiscoveryCall@nomyx.io/?ismsaljsauthenabled=true"
+            href="/book-infrastructure-fit-review"
             tone="amber"
-            target="_blank"
           />
           <span>We will tell you when Nomyx does not fit your asset best.</span>
         </div>

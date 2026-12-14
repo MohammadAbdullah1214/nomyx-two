@@ -136,8 +136,6 @@ export default function CompareCatalog() {
               <a
                 className="hc-link"
                 href={bookingUrl}
-                target="_blank"
-                rel="noopener noreferrer"
               >
                 <span>Book an Infrastructure Fit Review</span>
                 <ArrowRight

@@ -41,6 +41,7 @@ export default function NomyxVsSecuritizePage() {
         ctaTitle="Still comparing your options?"
         ctaDescription="Bring us your asset and your shortlist. We will help you name the questions your investment committee should answer before choosing a provider."
         ctaButtonText="Book an Infrastructure Fit Review"
+        ctaButtonLink="/book-infrastructure-fit-review"
       />
       <DownloadPopup />
     </>
