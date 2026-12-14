@@ -142,8 +142,8 @@ export const Footer = ({
               href={ctaButtonLink}
               variant="accent"
               className="h-14 !px-10 !text-white"
-              target="_blank"
-              rel="noopener noreferrer"
+              target={ctaButtonLink.startsWith("http") ? "_blank" : undefined}
+              rel={ctaButtonLink.startsWith("http") ? "noopener noreferrer" : undefined}
             />
           </div>
         ) : null}

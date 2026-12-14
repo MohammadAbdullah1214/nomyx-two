@@ -1,14 +1,12 @@
 import type { ReactNode } from "react";
 import AnimatedAction from "@/app/components/shared/AnimatedAction";
-const bookingUrl =
-  "https://bookings.cloud.microsoft/book/NomyxDiscoveryCall@nomyx.io/?ismsaljsauthenabled=true";
+const bookingUrl = "/book-infrastructure-fit-review";
 
 export function FitReviewAction() {
   return (
     <AnimatedAction
       text="Book an Infrastructure Fit Review"
       href={bookingUrl}
-      target="_blank"
     />
   );
 }

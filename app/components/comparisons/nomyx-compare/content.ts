@@ -1,5 +1,4 @@
-export const bookingUrl =
-  "https://bookings.cloud.microsoft/book/NomyxDiscoveryCall@nomyx.io/?ismsaljsauthenabled=true";
+export const bookingUrl = "/book-infrastructure-fit-review";
 
 export type CategoryId = "all" | "fund" | "credit" | "inst" | "re" | "first";
 
