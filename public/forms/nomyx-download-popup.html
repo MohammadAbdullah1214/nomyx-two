@@ -89,10 +89,10 @@ html.nxm-lock,html.nxm-lock body{overflow:hidden!important}
 
   var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
   var FIELD = { originating_cta: 24, source_page: 25, utm_source: 26, utm_medium: 27, utm_campaign: 28, utm_content: 29, utm_term: 30 };
-  function saved() { try { return JSON.parse(sessionStorage.getItem('nx_utm') || '{}'); } catch (e) { return {}; } }
+  function saved() { try { return JSON.parse(localStorage.getItem('nx_utm') || '{}'); } catch (e) { return {}; } }
   try { var q = new URLSearchParams(location.search), f = {}, any = false;
         UTM.forEach(function (k) { if (q.get(k)) { f[k] = q.get(k); any = true; } });
-        if (any) sessionStorage.setItem('nx_utm', JSON.stringify(f)); } catch (e) {}
+        if (any) localStorage.setItem('nx_utm', JSON.stringify(f)); } catch (e) {}
   function fill(form, cta) {
     if (!form) return;
     var q = new URLSearchParams(location.search), s = saved();

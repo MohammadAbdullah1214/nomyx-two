@@ -204,7 +204,7 @@ export default function FitReviewForm() {
       "30": "utm_term",
     };
 
-    // Populate hidden attribution fields (24-30) from URL, sessionStorage, or referrer
+    // Populate hidden attribution fields (24-30) from URL, localStorage, or referrer
     const form = formRef.current;
     if (form) {
       const url = new URLSearchParams(window.location.search);
@@ -220,7 +220,7 @@ export default function FitReviewForm() {
 
       let savedUtm: Record<string, string> = {};
       try {
-        savedUtm = JSON.parse(sessionStorage.getItem("nx_utm") || "{}");
+        savedUtm = JSON.parse(localStorage.getItem("nx_utm") || "{}");
       } catch {
         savedUtm = {};
       }

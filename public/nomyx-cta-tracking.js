@@ -2,7 +2,7 @@
  * Nomyx CTA + UTM attribution
  * Load once, sitewide (before </body>).
  *
- * 1. Remembers the UTM tags a visitor arrived with (for the browser session).
+ * 1. Remembers the UTM tags a visitor arrived with (across tabs in the same browser).
  * 2. When a visitor clicks any link to the booking page, it adds:
  *      originating_cta = the button's data-cta attribute, or its text as a slug
  *      source_page     = the page the visitor clicked from
@@ -23,13 +23,13 @@
     return (s || '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
   }
   function saved() {
-    try { return JSON.parse(sessionStorage.getItem(KEY) || '{}'); } catch (e) { return {}; }
+    try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; }
   }
-  // Remember UTMs from the landing URL (latest campaign wins within a session).
+  // Remember UTMs from the landing URL (latest campaign wins across tabs).
   try {
     var p = new URLSearchParams(location.search), found = {}, any = false;
     UTM.forEach(function (k) { if (p.get(k)) { found[k] = p.get(k); any = true; } });
-    if (any) sessionStorage.setItem(KEY, JSON.stringify(found));
+    if (any) localStorage.setItem(KEY, JSON.stringify(found));
   } catch (e) {}
 
   function values(cta) {
