@@ -62,7 +62,7 @@ export default function Hero() {
             href="/book-infrastructure-fit-review"
             tone="amber"
           />
-          <ScorecardDownload text="Or compare on paper first → Download the Evaluation Scorecard" />
+          <ScorecardDownload text="Or compare on paper first → Download the Infrastructure Evaluation Checklist" />
         </div>
         <div className="after">
           <p>

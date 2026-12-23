@@ -218,10 +218,10 @@ export const decisionGuides = [
     icon: "layers",
   },
   {
-    title: "Evaluation scorecard",
+    title: "Infrastructure Evaluation Checklist",
     description:
       "Twelve dimensions, four clusters, and one evidence scale for scoring any provider on your shortlist.",
-    actionLabel: "Open the scorecard",
+    actionLabel: "Open the checklist",
     href: "/three-model-comparison#matrix",
     icon: "shield-check",
   },

@@ -92,7 +92,7 @@ export const subFooterColumns: FooterColumn[] = [
     title: "Compare",
     links: [
       { name: "Nomyx vs. Securitize", href: "/nomyx-vs-securitize" },
-      { name: "Tokenization Platform Evaluation Scorecard", href: "/three-model-comparison#matrix" },
+      { name: "Infrastructure Evaluation Checklist", href: "/three-model-comparison#matrix" },
       { name: "Build vs. Buy Tokenization Infrastructure", href: "/settlemint-bitbond" },
       { name: "Tokenization Total Cost of Ownership", href: "/digishares-launch-entry#economics" },
       { name: "Five Stages of Capital Velocity Maturity", href: "/nomyx-vs-securitize#stages" },

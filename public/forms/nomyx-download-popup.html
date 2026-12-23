@@ -1,7 +1,7 @@
 <!-- ===== Nomyx download popup (ActiveCampaign Forms 6, 7, 8, 9) =====
 How to use: paste this whole block once on each page that has download buttons, just before </body>.
 Any button or link with data-nx-form="N" opens the popup with form N:
-  6 = Stage-Finder + Cost-of-Staying Worksheet   7 = Evaluation Scorecard
+  6 = Stage-Finder + Cost-of-Staying Worksheet   7 = Infrastructure Evaluation Checklist
   8 = Capital Velocity Worksheet                  9 = Institutional Buyer's Guide (hold until confirmed)
 Optional data-cta="name" sets the "Originating CTA" value; otherwise the button text is used.
 The forms are Dillon's full embeds, unchanged except the removed fonts.bunny.net import. Each form sits in a <template>
@@ -3032,7 +3032,7 @@ window._load_script = function(url, callback, isSubmit) {
 </template>
 <script>
 (function () {
-  var CFG = {"6":["Stage-Finder and Cost-of-Staying Worksheet","Find your capital velocity stage and price what staying there costs."],"7":["Evaluation Scorecard","Evaluate any tokenization infrastructure provider against the same evidence-based gates."],"8":["Capital Velocity Worksheet","Measure where capital waits in a lifecycle event and compare alternative operating paths."],"9":["Institutional Buyer's Guide","A guide for institutions evaluating tokenization infrastructure."]};
+  var CFG = {"6":["Stage-Finder and Cost-of-Staying Worksheet","Find your capital velocity stage and price what staying there costs."],"7":["Infrastructure Evaluation Checklist","Evaluate any tokenization infrastructure provider against the same evidence-based gates."],"8":["Capital Velocity Worksheet","Measure where capital waits in a lifecycle event and compare alternative operating paths."],"9":["Institutional Buyer's Guide","A guide for institutions evaluating tokenization infrastructure."]};
   // Optional: after a successful submit, send people to a download page instead of showing the message.
   // Fill these in once the download pages exist, e.g. 7: '/downloads/evaluation-scorecard'.
   var AFTER = { 6: '', 7: '', 8: '', 9: '' };
@@ -3092,7 +3092,7 @@ window._load_script = function(url, callback, isSubmit) {
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
-  // Deep link: /three-model-comparison#download-7 opens the Scorecard popup.
+  // Deep link: /three-model-comparison#download-7 opens the Infrastructure Evaluation Checklist popup.
   var m = location.hash.match(/^#download-(\d+)$/); if (m) open(m[1]);
   window.NomyxDownloadPopup = { open: open, close: close };
 })();

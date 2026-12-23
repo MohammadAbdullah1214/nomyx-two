@@ -6,7 +6,7 @@ export default function ScorecardDownload() {
   return (
     <>
       <AnimatedAction
-        text="Download Evaluation Scorecard"
+        text="Download Infrastructure Evaluation Checklist"
         tone="outline-white"
         dataNxForm="7"
         dataCta="three-model-scorecard"

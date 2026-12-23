@@ -31,7 +31,7 @@ export default function Closing() {
               href="/book-infrastructure-fit-review"
               tone="amber"
             />
-            <ScorecardDownload text="Not ready to talk? Download the Evaluation Scorecard" />
+            <ScorecardDownload text="Not ready to talk? Download the Infrastructure Evaluation Checklist" />
           </div>
           <p className="fine">
             No pressure to force a Nomyx recommendation. The goal serves one
