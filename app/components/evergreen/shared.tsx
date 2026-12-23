@@ -116,6 +116,7 @@ export const AnimatedButton = ({
   target,
   rel,
   className = "",
+  dataCta,
 }: {
   text: string;
   href?: string;
@@ -124,6 +125,7 @@ export const AnimatedButton = ({
   target?: string;
   rel?: string;
   className?: string;
+  dataCta?: string;
 }) => {
   const baseStyles = "group/btn relative inline-flex items-center justify-center gap-3 h-[52px] px-8 text-[15px] font-medium rounded-xl transition-all duration-300";
   const variants = {
@@ -137,6 +139,7 @@ export const AnimatedButton = ({
     <motion.a
       href={href}
       aria-label={text}
+      data-cta={dataCta}
       onClick={onClick}
       target={target}
       rel={rel}

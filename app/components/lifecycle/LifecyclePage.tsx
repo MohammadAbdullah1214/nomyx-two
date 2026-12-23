@@ -97,6 +97,7 @@ function Hero() {
               href="#worksheet"
               tone="outline"
               dataNxForm="6"
+              dataCta="lifecycle-stagefinder-1"
             />
           </div>
         </div>
@@ -765,6 +766,7 @@ function Assessment() {
             href="#worksheet"
             tone="outline"
             dataNxForm="6"
+            dataCta="lifecycle-stagefinder-4"
           />
         </div>
         <p className="lc-note">
@@ -859,6 +861,7 @@ export default function LifecyclePage() {
               href="#worksheet"
               tone="outline"
               dataNxForm="6"
+              dataCta="lifecycle-stagefinder-2"
             />
           </div>
         </div>

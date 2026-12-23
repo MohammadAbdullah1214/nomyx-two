@@ -60,9 +60,10 @@ export default function Hero() {
           <AnimatedAction
             text="Book an Infrastructure Fit Review"
             href="/book-infrastructure-fit-review"
+            dataCta="securitize-book"
             tone="amber"
           />
-          <ScorecardDownload text="Or compare on paper first → Download the Infrastructure Evaluation Checklist" />
+          <ScorecardDownload text="Or compare on paper first → Download the Infrastructure Evaluation Checklist" dataCta="securitize-checklist-top" />
         </div>
         <div className="after">
           <p>

@@ -320,6 +320,7 @@ export default function StageFinder() {
           text="Download the Stage-Finder + Cost-of-Staying Worksheet"
           tone="outline"
           dataNxForm="6"
+          dataCta="lifecycle-stagefinder-3"
         />
       </div>
     </>

@@ -75,6 +75,7 @@ export default function Hero() {
           <AnimatedAction
             text="Book an Infrastructure Fit Review"
             href="/book-infrastructure-fit-review"
+            dataCta="three-model-book-top"
             tone="amber"
           />
           <ScorecardDownload />

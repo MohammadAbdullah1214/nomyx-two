@@ -29,9 +29,10 @@ export default function Closing() {
             <AnimatedAction
               text="Book an Infrastructure Fit Review"
               href="/book-infrastructure-fit-review"
+              dataCta="securitize-book"
               tone="amber"
             />
-            <ScorecardDownload text="Not ready to talk? Download the Infrastructure Evaluation Checklist" />
+            <ScorecardDownload text="Not ready to talk? Download the Infrastructure Evaluation Checklist" dataCta="securitize-checklist-bottom" />
           </div>
           <p className="fine">
             No pressure to force a Nomyx recommendation. The goal serves one

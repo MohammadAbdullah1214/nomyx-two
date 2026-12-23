@@ -9,13 +9,13 @@ export default function ScorecardDownload() {
         text="Download Infrastructure Evaluation Checklist"
         tone="outline-white"
         dataNxForm="7"
-        dataCta="three-model-scorecard"
+        dataCta="three-model-checklist"
       />
       <AnimatedAction
         text="Download Capital Velocity Worksheet"
         tone="outline-white"
         dataNxForm="8"
-        dataCta="three-model-velocity-worksheet"
+        dataCta="three-model-worksheet"
       />
     </>
   );

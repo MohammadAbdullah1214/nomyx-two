@@ -136,6 +136,7 @@ export default function CompareCatalog() {
               <a
                 className="hc-link"
                 href={bookingUrl}
+                data-cta="nomyx-compare-book"
               >
                 <span>Book an Infrastructure Fit Review</span>
                 <ArrowRight

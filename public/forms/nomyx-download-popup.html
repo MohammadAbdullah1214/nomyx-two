@@ -3058,7 +3058,7 @@ window._load_script = function(url, callback, isSubmit) {
     current = id; lastTrigger = trigger || null;
     title.textContent = CFG[id][0]; sub.textContent = CFG[id][1];
     modal.classList.remove('is-done');
-    var cta = trigger ? (trigger.getAttribute('data-cta') || window.NomyxForms.slug(trigger.textContent)) : 'direct';
+    var cta = trigger ? (trigger.getAttribute('data-cta') || trigger.getAttribute('aria-label') || window.NomyxForms.slug(trigger.innerText)) : 'direct';
     load(id, cta);
     modal.hidden = false; document.documentElement.classList.add('nxm-lock');
     requestAnimationFrame(function () { modal.classList.add('is-open'); });

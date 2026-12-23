@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { usePathname } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { HoverTextSwap } from "@/app/components/evergreen/shared";
 
@@ -24,6 +25,10 @@ export default function AnimatedAction({
   dataCta,
 }: AnimatedActionProps) {
   const reducedMotion = useReducedMotion();
+  const pathname = usePathname();
+  const bookingCta = href === "/book-infrastructure-fit-review"
+    ? `${pathname.split("/").filter(Boolean).join("-") || "home"}-book`
+    : undefined;
   const tones = {
     accent: "border-transparent bg-accent text-white hover:bg-accent/90",
     "outline-white":
@@ -70,7 +75,7 @@ export default function AnimatedAction({
       target={target}
       rel={target === "_blank" ? "noopener noreferrer" : undefined}
       data-nx-form={dataNxForm}
-      data-cta={dataCta}
+      data-cta={dataCta || bookingCta}
     >
       {label}
     </motion.a>

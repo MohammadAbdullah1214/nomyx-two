@@ -140,6 +140,11 @@ export const Footer = ({
             <AnimatedButton
               text={ctaButtonText}
               href={ctaButtonLink}
+              dataCta={ctaButtonLink === "/book-infrastructure-fit-review"
+                ? pathname === "/nomyx-vs-securitize"
+                  ? "securitize-book"
+                  : `${pathname.split("/").filter(Boolean).join("-") || "home"}-book`
+                : undefined}
               variant="accent"
               className="h-14 !px-10 !text-white"
               target={ctaButtonLink.startsWith("http") ? "_blank" : undefined}

@@ -136,6 +136,7 @@ export default function Decisions() {
           <AnimatedAction
             text="Run these six against your asset → Book an Infrastructure Fit Review"
             href="/book-infrastructure-fit-review"
+            dataCta="securitize-book"
             tone="amber"
           />
         </div>

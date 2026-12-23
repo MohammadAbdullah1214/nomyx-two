@@ -55,6 +55,7 @@ export default function FitReview() {
           <AnimatedAction
             text="Book an Infrastructure Fit Review"
             href="/book-infrastructure-fit-review"
+            dataCta="securitize-book"
             tone="amber"
           />
           <span>We will tell you when Nomyx does not fit your asset best.</span>
