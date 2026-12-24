@@ -248,8 +248,7 @@ export default function EvidenceMatrix() {
                     into independent regulated ATS, broker-dealer, and exchange
                     partners, including the announced tZERO relationship.
                     Connectivity does not create liquidity.{" "}
-                    <span className="ev p">P</span>{" "}
-                    <span className="verify">C-24</span>
+                    <span className="ev p">P</span>
                   </>,
                   <>
                     <b className="lead">
