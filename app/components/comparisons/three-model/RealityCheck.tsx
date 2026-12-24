@@ -50,11 +50,12 @@ export default function RealityCheck() {
             <ul className="srclist">
               <li>
                 Compliance sits with each pool operator, delegated through
-                transfer hooks, so you build and own KYC and eligibility rules.
+                transfer hooks, so you build and own KYC and eligibility rules.{" "}
+                <span className="ev v">V</span>
               </li>
               <li>
                 An immutable core with modular extensions limits how far you
-                reshape asset logic.
+                reshape asset logic. <span className="ev v">V</span>
               </li>
               <li>
                 Recovery runs off-chain, so token terms and negotiated terms can

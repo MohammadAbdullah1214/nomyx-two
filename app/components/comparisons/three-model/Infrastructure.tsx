@@ -87,8 +87,10 @@ export default function Infrastructure() {
               Upgradeable contracts invite one question above all: who can
               change asset logic, and under what control? Nomyx answers with
               governance controls you configure and your LPs can observe:
-              multisignature approval on every upgrade (Illustrative 3-of-5),
-              timelocks on core financial logic (Illustrative 14 days), automated
+              multisignature approval on every upgrade{" "}
+              <span className="ev ill">Illustrative 3-of-5</span>, timelocks on
+              core financial logic{" "}
+              <span className="ev ill">Illustrative 14 days</span>, automated
               on-chain notice to LPs before any change, and a stated third-party
               audit cadence per facet. Upgradeability provides operational
               agility under fiduciary consent, not unilateral discretion. Nomyx
