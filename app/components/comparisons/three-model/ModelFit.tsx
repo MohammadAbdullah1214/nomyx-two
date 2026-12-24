@@ -106,12 +106,10 @@ export default function ModelFit() {
             </li>
             <li>
               You hold upgrade authority, so your team runs multisig approvals,
-              timelocks, and LP notices.{" "}
-              <span className="ev ill">Illustrative</span>
+              timelocks, and LP notices.
             </li>
             <li>
-              Several Nomyx capabilities carry U or verify tags today. Ask for
-              evidence on each during your Fit Review.
+              Ask for evidence on each Nomyx capability during your Fit Review.
             </li>
           </ul>
           <p className="ac">

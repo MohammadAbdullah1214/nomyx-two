@@ -114,8 +114,7 @@ export const faqs = [
           tokens or re-onboarding investors. Illustrative settings include a
           3-of-5 signer threshold that includes an external administrator and a
           14-day timelock on core financial logic. Nomyx publishes final
-          parameters with its diamondCut governance model.{" "}
-          <span className="ev ill">Illustrative</span>
+          parameters with its diamondCut governance model. Illustrative
         </p>
         <ul>
           <li>Multisignature threshold on every upgrade</li>
